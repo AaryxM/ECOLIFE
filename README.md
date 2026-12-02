@@ -1,17 +1,5 @@
 # EcoLife – website + installable app (PWA)
 
-## Try it on your computer
-The install and offline features only work over http(s), not by double-clicking the files.
-From this folder run:
-
-    python3 -m http.server 8000
-
-then open http://localhost:8000/login.html
-
-## Put it online (free, HTTPS is automatic)
-Upload this whole folder to Netlify (drag and drop at app.netlify.com/drop), Vercel,
-Cloudflare Pages or GitHub Pages. Open the link on your phone.
-
 ## Install it
 - Android (Chrome): menu ⋮ → "Install app" / "Add to Home screen"
   (or use the "Install the EcoLife app" button in the footer).
